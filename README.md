@@ -24,6 +24,16 @@ Total: **10,835** lines of code across **53** files in the top 5 languages.
 | Sh | 31 | 4 | 12 | 2 |
 | Markdown | 0 | 174 | 84 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **2.8 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/21 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/banga/git-split-diffs>
@@ -46,12 +56,12 @@ Total: **10,835** lines of code across **53** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last180d | 2026-06-09 | 0 | 1 | 6 | 0 | 1 | 0 |
-| 360d | 2025-12-11 | 0 | 7 | 7 | 0 | 1 | 0 |
-| last720d | 2024-12-16 | 1 | 9 | 8 | 0 | 3 | 11 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last180d | 2026-06-11 | 0 | 1 | 6 | 0 | 1 | 1 |
+| 360d | 2025-12-13 | 0 | 7 | 7 | 0 | 1 | 8 |
+| last720d | 2024-12-18 | 1 | 9 | 8 | 0 | 3 | 11 |
 
 ## Improve this data
 
@@ -62,4 +72,4 @@ Install metadata for git-split-diffs lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:38:21Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:33:22Z._
